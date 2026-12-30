@@ -1,29 +1,68 @@
 # Nous
 
-A Dynamic Island for the Mac's notch: music, meetings, timers, tasks, a shelf for files, and small windows into your other tools.
+Nous is a Dynamic Island for the MacBook notch. It shows music, meetings, timers, tasks, files and data from other tools in and around the notch.
 
-**[Download the newest version](https://github.com/reezcode/nous-releases/releases/latest)**
+**[Download the latest version](https://github.com/reezcode/nous-releases/releases/latest)**
+
+## Requirements
+
+- macOS 26 (Tahoe) or later
+- An Apple Silicon Mac with a notch
 
 ## Install
 
-Nous needs an Apple Silicon Mac with a notch and macOS 26 (Tahoe) or later.
+1. Download and open the `.dmg` file.
+2. Drag **Nous** to **Applications**.
+3. Open Nous from Applications. macOS blocks the first launch because the app is not notarized by Apple.
+4. Go to **System Settings > Privacy & Security**, and click **Open Anyway** next to Nous. This is required only once for each version you install.
+5. Complete the setup assistant.
 
-1. Open the `.dmg` and drag Nous onto Applications.
-2. Open Nous from Applications. If macOS says it "can't be opened", go to **System Settings › Privacy & Security**, scroll down, and click **Open Anyway** next to Nous. That is asked once.
-3. The setup takes it from there.
+Nous runs in the menu bar (capsule icon) and has no Dock icon.
 
-Nous has no Dock icon. Look for the capsule in the menu bar, and hover the notch.
+## Use Nous
 
-**Updating** is the same: download, then drag it over the old one. Your settings stay. Nous looks once a day and tells you when there is something newer.
+| Action | Result |
+| --- | --- |
+| Hold the pointer over the notch | Opens the island |
+| Swipe left or right on the open island | Changes the page |
+| Right-click the open island | Shows commands for the current item |
+| Drag files to the notch | Stores them on the shelf |
+| Press <kbd>⌃⌥T</kbd> | Starts a timer |
+| Press <kbd>⌃⌥P</kbd> | Starts a Pomodoro |
+| Press <kbd>⌃⌥N</kbd> | Adds a task |
 
-**Removing it:** choose Quit in its menu and move Nous to the Trash. Its settings are in `~/Library/Application Support/Nous`.
+To choose what the island shows, use **Activities** in the menu bar. To change all options in one place, choose **Set Up Nous…**.
 
-## Modules
+## Add modules
 
-**Nous Store…** in the menu bar has more for your notch. Anyone can add to it: see [nous-modules](https://github.com/reezcode/nous-modules).
+Modules show data from other apps and sites. To browse and install them, choose **Nous Store…** from the menu bar. The modules are maintained in the [nous-modules](https://github.com/reezcode/nous-modules) repository, which accepts contributions.
 
-## Help
+## Update
 
-Found a bug, or missing something? [Open an issue](https://github.com/reezcode/nous-releases/issues). Say which version you have (**Check for Updates…** in the menu shows it) and what you did.
+Nous checks for a new version once a day and shows an alert when one is available. To update, download the new version, quit Nous, and replace the app in Applications. Your settings are kept.
+
+To check manually, choose **Check for Updates…** from the menu bar.
+
+## Uninstall
+
+1. Choose **Quit Nous** from the menu bar.
+2. Move Nous from Applications to the Trash.
+3. To remove your settings and tasks as well, delete `~/Library/Application Support/Nous`.
+
+## Permissions and privacy
+
+macOS asks for permission when an activity first needs it: Calendar, Bluetooth, the Downloads folder, or control of Music and Spotify. You can decline any of them. Only that activity is affected.
+
+Nous has no accounts, analytics or tracking. It contacts GitHub once a day to check for new versions and module updates. You can turn this off with **Check for Updates Daily** in the menu bar. Modules, Notion sync and feeds connect to their services only if you set them up.
+
+## Report a problem
+
+[Open an issue](https://github.com/reezcode/nous-releases/issues) and include:
+
+- The Nous version, shown by **Check for Updates…**
+- The macOS version
+- The steps that cause the problem
+
+## License
 
 Nous is free to use. All rights reserved.
