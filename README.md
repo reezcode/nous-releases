@@ -2,6 +2,8 @@
 
 Nous is a Dynamic Island for the MacBook notch. It shows music, meetings, timers, tasks, files and data from other tools in and around the notch.
 
+![The setup assistant, with the music player open in the notch and a switch for each activity: Music, Calendar, Tasks, Pomodoro, Timer, Shelf, Downloads, Battery, Devices, and Camera & Mic](images/nous.png)
+
 **[Download the latest version](https://github.com/reezcode/nous-releases/releases/latest)**
 
 ## Requirements
@@ -13,11 +15,30 @@ Nous is a Dynamic Island for the MacBook notch. It shows music, meetings, timers
 
 1. Download and open the `.dmg` file.
 2. Drag **Nous** to **Applications**.
-3. Open Nous from Applications. macOS blocks the first launch because the app is not notarized by Apple.
-4. Go to **System Settings > Privacy & Security**, and click **Open Anyway** next to Nous. This is required only once for each version you install.
-5. Complete the setup assistant.
+3. Open Nous from Applications. macOS blocks the first launch. To allow it, follow the steps in [If macOS blocks Nous](#if-macos-blocks-nous).
+4. Complete the setup assistant.
 
 Nous runs in the menu bar (capsule icon) and has no Dock icon.
+
+### If macOS blocks Nous
+
+The first time you open Nous, macOS shows a warning that it could not verify the app. This happens because Nous is not notarized, which means that Apple has not checked it. Continue only if you downloaded Nous from this page.
+
+1. In the warning, click **Done**. Do not click **Move to Trash**.
+2. Open **System Settings**, and click **Privacy & Security** in the sidebar.
+3. Scroll down to **Security**. Next to the message about Nous, click **Open Anyway**.
+4. Enter your password or use Touch ID.
+5. If the warning appears again, click **Open Anyway** or **Open**.
+
+You do this once for each version that you install.
+
+| Problem | Solution |
+| --- | --- |
+| **Open Anyway** is not shown | The button is available for about an hour after macOS blocks the app. Open Nous again, click **Done**, and go back to **Privacy & Security** |
+| You clicked **Move to Trash** | Drag Nous from the `.dmg` file to **Applications** again |
+| The Mac belongs to a company or school | The administrator might not allow apps that are not notarized |
+
+Apple describes the same steps in [Safely open apps on your Mac](https://support.apple.com/en-us/102445).
 
 ## Use Nous
 
@@ -39,7 +60,14 @@ Modules show data from other apps and sites. To browse and install them, choose 
 
 ## Update
 
-Nous checks for a new version once a day and shows an alert when one is available. To update, download the new version, quit Nous, and replace the app in Applications. Your settings are kept.
+Nous checks for a new version once a day and shows an alert when one is available. To update:
+
+1. Download the new version.
+2. Choose **Quit Nous** from the menu bar.
+3. Replace the app in Applications, and open it.
+4. [Allow the new version](#if-macos-blocks-nous) in System Settings.
+
+Your settings and tasks are kept. macOS treats each version as a new app, so it can ask again for permissions that you already gave, such as Calendar, and for access to the keys that Nous saved in your keychain.
 
 To check manually, choose **Check for Updates…** from the menu bar.
 
